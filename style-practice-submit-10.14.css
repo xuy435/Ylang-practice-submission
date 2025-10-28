@@ -1,0 +1,23 @@
+body {
+  background-color: rgb(250, 241, 195);
+  font-family: "Source Code Pro", monospace;
+  margin: 0;
+}
+
+h1 {
+  text-align: right;
+  margin-right: 40px;
+}
+
+.container {
+  background-color: rgb(250, 241, 195);
+  position: relative;
+  padding: 100px 0;
+}
+
+.child {
+  background-color: rgb(223, 202, 153);
+  width: 50%;
+  margin: 0 auto;  
+  padding: 100px;
+}

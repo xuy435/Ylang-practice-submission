@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background-color: #fff7cc; 
+  font-family: 'Courier New', Courier, monospace;
+  height: 100vh;
+  position: relative;
+}
+
+
+h1 {
+    font-size: 50px;
+  text-align: center;
+  margin-top: 70px; 
+  margin-bottom: 100px; 
+}
+
+
+.container {
+  position: relative;
+  width: 80%;
+  height: 50vh; 
+  margin: 0 auto; 
+}
+
+
+.left-box,
+.right-box {
+  position: absolute;
+  top: 0;
+  width: 45%;
+  height: 100%;
+  background-color: #efe5cb;
+  box-sizing: border-box;
+}
+
+
+.left-box { left: 0; }
+.right-box { right: 0; }
+
+
+.left-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-box img {
+  width: 40%;   
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+.right-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+  text-align: left;
+  overflow: hidden;
+}
